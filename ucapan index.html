@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selamat Ulang Tahun Sayang! ❤️</title>
+    <style>
+        /* Mengatur latar belakang halaman */
+        body {
+            background-color: #ffeef2;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        /* Desain Kotak Kartu Ucapan */
+        .card {
+            background-color: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(255, 105, 180, 0.3);
+            text-align: center;
+            max-width: 450px;
+            width: 90%;
+            border: 2px solid #ffb6c1;
+        }
+
+        /* Dekorasi Animasi Balon/Hati di atas */
+        .emoji-header {
+            font-size: 50px;
+            animation: bounce 2s infinite;
+        }
+
+        h1 {
+            color: #ff4d6d;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .sub-title {
+            color: #777;
+            font-size: 16px;
+            font-style: italic;
+            margin-bottom: 25px;
+        }
+
+        p {
+            color: #4a4a4a;
+            line-height: 1.6;
+            font-size: 15px;
+        }
+
+        /* Tombol Rahasia */
+        .btn-love {
+            background-color: #ff4d6d;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 25px;
+            cursor: pointer;
+            margin-top: 20px;
+            box-shadow: 0 5px 15px rgba(255, 77, 109, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        .btn-love:hover {
+            background-color: #ff758f;
+            transform: scale(1.05);
+        }
+
+        /* Pesan Rahasia yang Tersembunyi */
+        .secret-message {
+            display: none;
+            margin-top: 25px;
+            padding: 15px;
+            background-color: #fff0f3;
+            border-left: 4px solid #ff4d6d;
+            border-radius: 5px;
+            text-align: left;
+            animation: fadeIn 1s ease;
+        }
+
+        /* Animasi Bergerak */
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="emoji-header">🎈🎂🎁</div>
+        <h1>Happy Birthday, Sayang! ❤️</h1>
+        <div class="sub-title">Selamat bertambah usia untuk orang favoritku...</div>
+        
+        <p>
+            Hari ini adalah hari yang sangat spesial karena di hari inilah kamu dilahirkan ke dunia. 
+            Terima kasih ya sudah menjadi bagian terindah dalam hidupku, selalu menghiburku, 
+            dan membawa banyak kebahagiaan setiap harinya.
+        </p>
+        <p>
+            Semoga di umur yang baru ini, kamu selalu diberikan kesehatan, dilancarkan segala urusannya, 
+            dan semua impian serta cita-citamu segera tercapai. Aku akan selalu ada di sini untuk mendukungmu.
+        </p>
+
+        <button class="btn-love" onclick="tampilkanPesan()">Klik di Sini Ada Sesuatu ❤️</button>
+
+        <div class="secret-message" id="pesanRahasia">
+            <strong>Doa Khusus dari Aku:</strong><br>
+            "I love you so much! Jangan pernah lelah untuk jadi orang baik ya. 
+            Semoga kita bisa terus merayakan hari ulang tahunmu bersama-sama di tahun-tahun berikutnya. 
+            Selamat hari lahir, Sayangku! 🌸✨"
+        </div>
+    </div>
+
+    <script>
+        function tampilkanPesan() {
+            var pesan = document.getElementById("pesanRahasia");
+            // Jika pesan sedang tersembunyi, maka tampilkan. Jika sudah tampil, sembunyikan kembali.
+            if (pesan.style.display === "none" || pesan.style.display === "") {
+                pesan.style.display = "block";
+            } else {
+                pesan.style.display = "none";
+            }
+        }
+    </script>
+
+</body>
+</html>
